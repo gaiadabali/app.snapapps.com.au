@@ -34,7 +34,7 @@ describe('GodSwitcherContent', () => {
     const m = html(true);
     expect(text(m)).toContain('You are here');
     expect(m).toContain('aria-label="SnapApps, Scan and keep every receipt. You are here."');
-    expect(m).not.toContain('app.snapapps.gaiada.com');
+    expect(m).not.toContain('app-snapapps.gaiada.com');
   });
 
   it('labels the external links, and gives the close button a name', () => {

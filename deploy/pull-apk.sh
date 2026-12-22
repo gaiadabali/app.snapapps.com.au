@@ -50,7 +50,7 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_DIR="${REPO_DIR:-/opt/snap-apps}"
-REPO_SLUG="${REPO_SLUG:-gaiadabali/snap-app}"
+REPO_SLUG="${REPO_SLUG:-gaiadabali/app.snapapps.com.au}"
 GITHUB_API="${GITHUB_API:-https://api.github.com}"
 STATE_DIR="${STATE_DIR:-/var/lib/snap-apps}"
 SECRETS="${SECRETS:-/etc/snap-apps/secrets/github.env}"

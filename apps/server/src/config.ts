@@ -320,6 +320,9 @@ const schema = z.object({
       z
         .enum(
           [
+            // The app's host from 2026-12-23 (owner: apps live on app-<name>.gaiada.com).
+            'https://app-snapapps.gaiada.com/oauth/yourtal',
+            // The PWA's host from 2026-11-27 to 2026-12-23, kept so a server whose .env still names it boots.
             'https://app.snapapps.gaiada.com/oauth/yourtal',
             // The PWA's host before 2026-11-27, kept so a server whose .env still names it boots.
             'https://snapapp.app.gaiada.com/oauth/yourtal',

@@ -42,7 +42,7 @@ export const GOD_BRANDS: GodBrandList = {
       name: 'YourTal',
       purpose: 'Watch, earn and spend locally',
       url: 'https://yourtal.gaiada.com',
-      appUrl: 'https://member.yourtal.gaiada.com',
+      appUrl: 'https://app-yourtal.gaiada.com',
       adultsOnly: false,
     },
     {
@@ -50,7 +50,7 @@ export const GOD_BRANDS: GodBrandList = {
       name: 'SnapApps',
       purpose: 'Scan and keep every receipt',
       url: 'https://snapapps.gaiada.com',
-      appUrl: 'https://app.snapapps.gaiada.com',
+      appUrl: 'https://app-snapapps.gaiada.com',
       adultsOnly: false,
     },
     {

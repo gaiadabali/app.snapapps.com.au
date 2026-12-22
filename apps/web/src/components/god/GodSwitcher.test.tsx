@@ -25,7 +25,7 @@ describe('GodSwitcherPanel', () => {
     const m = panel(true);
     expect(m).toContain('role="dialog"');
     expect(m).toContain('aria-label="GOD apps"');
-    expect(m).toContain('href="https://member.yourtal.gaiada.com"');
+    expect(m).toContain('href="https://app-yourtal.gaiada.com"');
     expect(m).toContain('href="https://freetaxreturns.com.au"');
     expect(m).toContain('Watch, earn and spend locally');
     expect(m).toContain('Your free deduction worksheet');
@@ -36,7 +36,7 @@ describe('GodSwitcherPanel', () => {
     const m = panel(true);
     expect(m).toContain('aria-current="true"');
     expect(m).toContain('You are here');
-    expect(m).not.toContain('app.snapapps.gaiada.com');
+    expect(m).not.toContain('app-snapapps.gaiada.com');
   });
 
   it('sends Spambank to this app’s Mail screen for an adult, and hides it otherwise', () => {

@@ -15,7 +15,9 @@ import { ReleaseBlock, ReleaseCard, SpecRow } from '../_components/release-card'
 import { CopyableChecksum } from './copyable-checksum';
 import './download.css';
 
-const PUBLIC_URL = process.env.WEB_PUBLIC_URL ?? 'http://127.0.0.1:3000';
+// A website page: its canonical URL is on the website's origin, not the app's.
+const PUBLIC_URL =
+  process.env.SITE_PUBLIC_URL ?? process.env.WEB_PUBLIC_URL ?? 'http://127.0.0.1:3000';
 const PAGE_URL = `${PUBLIC_URL}/download`;
 
 const TITLE = 'Download SnapApps for iPhone and Android';

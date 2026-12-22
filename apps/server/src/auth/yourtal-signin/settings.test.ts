@@ -88,7 +88,7 @@ describe('Sign in with YourTal settings', () => {
 
   it('follows WEB_PUBLIC_URL for the website redirect, and the phone App Link follows to the same host (2026-11-27 move)', async () => {
     const file = await privateJwkFile('host-move.jwk');
-    vi.stubEnv('YOURTAL_OIDC_ISSUER', 'https://member.yourtal.gaiada.com/oidc');
+    vi.stubEnv('YOURTAL_OIDC_ISSUER', 'https://app-yourtal.gaiada.com/oidc');
     vi.stubEnv('YOURTAL_OIDC_WEB_CLIENT_ID', 'snapapp-staging-web');
     vi.stubEnv('YOURTAL_OIDC_MOBILE_CLIENT_ID', 'snapapp-staging-mobile');
     vi.stubEnv('YOURTAL_OIDC_KEY_FILE', file);
@@ -131,13 +131,13 @@ describe('Sign in with YourTal settings', () => {
     expect(oidc.isClientConfigured('mobile', 'web')).toBe(false);
     expect(oidc.isClientConfigured('mobile', 'native')).toBe(true);
 
-    vi.stubEnv('YOURTAL_OIDC_MOBILE_WEB_REDIRECT_URI', 'https://app.snapapps.gaiada.com/oauth/yourtal');
+    vi.stubEnv('YOURTAL_OIDC_MOBILE_WEB_REDIRECT_URI', 'https://app-snapapps.gaiada.com/oauth/yourtal');
     ({ settings, oidc } = await load());
     expect(settings.yourtalSignInSettings()?.mobile).toEqual({
       kind: 'mobile',
       clientId: 'snapapp-staging-mobile',
       redirectUri: 'au.com.snapapps.app:/oauth/yourtal',
-      webRedirectUri: 'https://app.snapapps.gaiada.com/oauth/yourtal',
+      webRedirectUri: 'https://app-snapapps.gaiada.com/oauth/yourtal',
     });
     expect(oidc.isClientConfigured('mobile', 'web')).toBe(true);
 

@@ -49,7 +49,10 @@ export const metadata: Metadata = {
   },
   description:
     'Photograph a receipt and SnapApps reads every line, splits GST-free from taxable, checks it is a valid tax invoice and keeps a true copy for five years. Then it shows you where the money went.',
-  metadataBase: new URL(process.env.WEB_PUBLIC_URL ?? 'http://127.0.0.1:3000'),
+  // The website's own origin (canonical and Open Graph URLs). WEB_PUBLIC_URL is the app's origin (sign-in, panels).
+  metadataBase: new URL(
+    process.env.SITE_PUBLIC_URL ?? process.env.WEB_PUBLIC_URL ?? 'http://127.0.0.1:3000',
+  ),
   icons: {
     icon: [
       { url: '/brand/snapapp-mark.svg', type: 'image/svg+xml' },

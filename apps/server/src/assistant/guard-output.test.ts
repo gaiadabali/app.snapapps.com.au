@@ -111,7 +111,7 @@ describe('links and contacts', () => {
     expect(allowedHref('https://snapapps.gaiada.com/download/', official)).toBe('/download');
     // The pre-2026-11-27 host still means this site (old links in saved answers).
     expect(allowedHref('https://snapapp.gaiada.com/download/', official)).toBe('/download');
-    expect(allowedHref('https://app.snapapps.gaiada.com/download', official)).toBeNull();
+    expect(allowedHref('https://app-snapapps.gaiada.com/download', official)).toBeNull();
     expect(allowedHref('mailto:support@snapapps.com.au', official)).toBe('mailto:support@snapapps.com.au');
     expect(allowedHref('mailto:someone@else.com', official)).toBeNull();
     expect(allowedHref('/admin', official)).toBeNull();

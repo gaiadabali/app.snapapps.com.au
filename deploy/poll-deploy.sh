@@ -40,7 +40,7 @@
 set -euo pipefail
 
 REPO_DIR="${REPO_DIR:-/opt/snap-apps}"
-REPO_SLUG="${REPO_SLUG:-gaiadabali/snap-app}"
+REPO_SLUG="${REPO_SLUG:-gaiadabali/app.snapapps.com.au}"
 BRANCH="${BRANCH:-main}"
 # The two workflows that make a commit deployable, by FILE name. Each is asked
 # about on its own (`/actions/workflows/<file>/runs`), never through the
